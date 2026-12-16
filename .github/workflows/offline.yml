@@ -1,0 +1,38 @@
+name: Offline verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Python 3.13 on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Record environment and create standard-library environment
+        run: |
+          echo "Runner image: $ImageOS $ImageVersion"
+          python -c "import platform; print(platform.platform(), platform.python_version())"
+          python -m venv --without-pip .venv
+      - name: Validate fictional configuration
+        run: .venv/bin/python municipal_crawler.py --config configs/example.json --validate-only
+      - name: Run offline tests
+        run: .venv/bin/python -ISB -m unittest discover -s tests -t .
+      - name: Run fictional demonstration
+        run: .venv/bin/python examples/offline_demo.py
