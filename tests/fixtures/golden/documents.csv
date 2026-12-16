@@ -1,0 +1,3 @@
+﻿url,media_id,document_type,status,content_type,filename,content_length,last_modified,first_seen_from,first_seen_link_text,first_seen_at,source_page_count,notes
+https://town-a.example/media/7,7,pdf,200,application/pdf,budget.pdf,512,,https://town-a.example/media/7,[direct],2026-09-01T12:00:00+00:00,2,
+https://town-a.example/media/8,8,unknown,404,text/html,,,,https://town-a.example/,Minutes,2026-09-01T12:00:00+00:00,1,Unresolved response

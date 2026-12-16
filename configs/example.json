@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "municipality": {"name": "Town of Alder Brook", "state": "MA"},
+  "start_urls": ["https://town-a.example/", "https://www.town-a.example/boards/"],
+  "allowed_hosts": ["town-a.example", "www.town-a.example"],
+  "documents": {
+    "extensions": [".pdf", ".docx"],
+    "path_prefixes": ["/media/", "/documents/download"],
+    "media_id_prefix": "/media/"
+  },
+  "exclude": {
+    "path_prefixes": ["/admin/", "/search"],
+    "link_text": ["View PDF", "View PDF of Page"]
+  },
+  "crawl": {"max_pages": 25, "max_documents": 100, "delay_seconds": 1.0},
+  "output": {"directory": "output/town-a"}
+}

@@ -1,0 +1,46 @@
+Town of Alder Brook — Offline document inventory
+
+Overview
+The run found 2 unique document candidates.
+HTTP status and MIME type confirmed 1. 1 candidate remains unresolved.
+No page targets remain pending. Neither budget left work undone.
+Finishing the queue does not establish complete municipal coverage.
+
+Execution conditions
+Page queue exhausted: yes
+Page limit reached: no
+Document inspection limit reached: no
+
+Pages
+Discovered page targets: 1
+Attempted page targets: 1
+Pending page targets: 0
+Successful HTML responses: 1
+Direct document responses: 0
+Other page outcomes: 0
+
+Documents
+Unique document candidates: 2
+Dedicated inspections: 2
+Direct response inspections: 0
+Inspected documents: 2
+HTTP/MIME-confirmed documents: 1
+Confirmed PDFs: 1
+Inspected unresolved candidates: 1
+Budget-deferred candidates: 0
+Total unresolved candidates: 1
+
+Sources
+Actual linked source pages: 1
+Known effective linked pages: 1
+Synthetic direct relationships: 1
+Document-source pairs including direct: 3
+Link-text relationships including direct: 4
+
+Excluded anchor occurrences
+Route exclusions: 1
+Link-text exclusions: 1
+Invalid or unauthorized links: 1
+
+Confirmation requires HTTP 200 and a recognized document MIME type.
+File contents, accessibility and municipal inventory completeness are unverified.

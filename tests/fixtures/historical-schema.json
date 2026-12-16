@@ -1,0 +1,37 @@
+{
+  "pages.csv": [
+    "url",
+    "title",
+    "status",
+    "content_type",
+    "fetched_at",
+    "outgoing_internal_links",
+    "document_links",
+    "excluded_view_pdf_links",
+    "notes"
+  ],
+  "documents.csv": [
+    "url",
+    "media_id",
+    "document_type",
+    "status",
+    "content_type",
+    "filename",
+    "content_length",
+    "last_modified",
+    "first_seen_from",
+    "first_seen_link_text",
+    "first_seen_at",
+    "source_page_count",
+    "notes"
+  ],
+  "links.csv": [
+    "document_url",
+    "document_type",
+    "media_id",
+    "source_page_url",
+    "source_page_title",
+    "source_category",
+    "link_text"
+  ]
+}

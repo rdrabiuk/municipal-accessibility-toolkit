@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "municipality": {"name": "Town of Birch Hollow"},
+  "allowed_hosts": ["town-b.example"],
+  "start_urls": ["https://town-b.example/council/"],
+  "documents": {
+    "extensions": [".txt"],
+    "path_prefixes": ["/files/get"],
+    "media_id_prefix": "/files/get/"
+  },
+  "exclude": {"path_prefixes": ["/private"], "link_text": ["Print copy"]},
+  "crawl": {"max_pages": 10, "max_documents": 20},
+  "output": {"directory": "output/town-b"}
+}

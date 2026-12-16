@@ -1,0 +1,4 @@
+﻿resource_kind,requested_url,effective_url,status,content_type,resolution_status
+document,https://town-a.example/media/7,https://town-a.example/media/7,200,application/pdf,unchanged
+document,https://town-a.example/media/8,https://town-a.example/media/8,404,text/html,unchanged
+page,https://town-a.example/,https://town-a.example/boards/,200,text/html,changed

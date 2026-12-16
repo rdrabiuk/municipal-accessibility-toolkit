@@ -1,0 +1,41 @@
+# Local environments, Python caches and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage
+.pytest_cache/
+.DS_Store
+
+# Private settings, output, checkpoint state and recovery files
+.env
+.env.*
+/configs/*.local.json
+/output/
+*.log
+*.bundle
+*.zip
+*.tar*
+*.lock
+.state-*
+.publishing-*
+state.json*
+execution.json
+manifest.json
+pages.csv
+documents.csv
+links.csv
+provenance.csv
+summary.txt
+!/tests/fixtures/golden/*.csv
+!/tests/fixtures/golden/summary.txt
+
+# Never share authentication or browser state
+browser_profile/
+browser_profiles/
+playwright/.auth/
+storage_state*.json
+*.har
