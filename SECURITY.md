@@ -18,9 +18,9 @@ credentials, real URLs with sensitive parameters, private paths, raw logs or
 checkpoint records. Prepare a small fictional reproduction with the affected
 version, expected behavior and observed impact.
 
-GitHub private vulnerability reporting is the intended disclosure channel.
-Activation and verification are planned after the repository becomes public.
-Once available, use **Security → Report a vulnerability** in this repository.
+GitHub private vulnerability reporting is enabled. Sign in to GitHub and
+[report a vulnerability privately](https://github.com/rdrabiuk/municipal-accessibility-toolkit/security/advisories/new)
+or select **Security → Report a vulnerability** in this repository.
 
 If that option is unavailable, use an existing authorized private project
 contact or withhold sensitive details until a private route is established.

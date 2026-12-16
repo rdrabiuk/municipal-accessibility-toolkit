@@ -40,13 +40,14 @@ the original source-dependent schema test.
 
 ## Public launch
 
-- [ ] Obtain explicit authorization for the exact public revision and change
-  visibility only for the curated repository.
-- [ ] Enable and independently verify GitHub private vulnerability reporting
-  after public visibility. Update [security guidance](../SECURITY.md).
-- [ ] Check the public README, workflow badge, license, links, anonymous clone,
-  clean installation, tests and fictional demonstration.
-- [ ] Obtain separate approval before tagging or publishing a versioned release.
+- [x] Publish the approved curated revision while keeping the engineering
+  repository and its history private.
+- [x] Enable GitHub private vulnerability reporting, verify the reporting
+  link and update [security guidance](../SECURITY.md).
+- [x] Check the public README, workflow badge, license, Issues, Discussions
+  and anonymous clone. Run the documented clean installation, tests and demo.
+- [x] Obtain approval for the initial offline release, subject to successful
+  verification of the final revision on Linux and macOS.
 
 ## Additional requirements before operational use
 
