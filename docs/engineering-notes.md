@@ -9,7 +9,7 @@ describe the original milestone, including work completed in later phases.
 ## Historical CSV compatibility in this distribution
 
 The private test parsed the preserved browser source without executing it.
-For this candidate the ordered PageRow and DocumentRow fields and the literal
+For this distribution, the ordered PageRow and DocumentRow fields and the literal
 links header were extracted from that source into a fixed
 [three-table specification](../tests/fixtures/historical-schema.json).
 The [output test](../tests/test_outputs.py) compares both the declared columns

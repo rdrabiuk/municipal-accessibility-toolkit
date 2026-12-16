@@ -1,4 +1,4 @@
-# Security boundaries
+# Municipal Accessibility Toolkit security
 
 The generalized toolkit processes fictional offline evidence. The historical
 browser implementation is excluded. Never supply credentials, browser state, municipal records
@@ -16,11 +16,14 @@ interpreted as spreadsheet formulas. Use a text editor for review.
 Stop the affected operation and preserve evidence privately. Do not post
 credentials, real URLs with sensitive parameters, private paths, raw logs or
 checkpoint records. Prepare a small fictional reproduction with the affected
-version, expected behavior and observed impact. Coordinate privately with the
-product owner through an already authorized project contact. If no such contact
-is available, withhold sensitive details until a private route is established.
+version, expected behavior and observed impact.
 
-Do not open a public issue or pull request with vulnerability details. A
-private reporting route and responsible contact must be approved before
-publication. No response timetable or support commitment is offered.
-See the [outstanding release decisions](docs/release-readiness.md).
+GitHub private vulnerability reporting is the intended disclosure channel.
+Activation and verification are planned after the repository becomes public.
+Once available, use **Security → Report a vulnerability** in this repository.
+
+If that option is unavailable, use an existing authorized private project
+contact or withhold sensitive details until a private route is established.
+Never disclose vulnerabilities in public issues, discussions or pull requests.
+No response timetable or support commitment is offered.
+See the [release checklist](docs/release-readiness.md).

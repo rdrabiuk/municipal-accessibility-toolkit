@@ -1,10 +1,11 @@
-# Contributing to the offline toolkit
+# Contributing to the Municipal Accessibility Toolkit
 
-This curated candidate remains private. Distribution under the [MIT License](LICENSE)
-is proposed, subject to ownership and publication-rights confirmation. Coordinate
-with the product owner before submitting material. Confirm that you have
-permission to contribute it under the intended terms and identify any third-party
-notices or restrictions. No contribution agreement is assumed.
+The project uses the [MIT License](LICENSE). Confirm you have permission to
+contribute under these terms and identify any third-party notices or restrictions.
+
+Use GitHub Discussions for workflow questions and proposals. For a reproducible
+bug, open an issue with fictional inputs and expected and actual results.
+For suspected vulnerabilities, follow [SECURITY.md](SECURITY.md) instead.
 
 Municipal reviewers can describe a workflow, compare expected results with
 the fictional demo or express interest in a future pilot through an existing
@@ -27,4 +28,4 @@ Interest in collaboration confers no authorization to crawl.
    rationale and limitations in the body.
 
 See [security guidance](SECURITY.md) for suspected exposures and the
-[release checklist](docs/release-readiness.md) for unresolved decisions.
+[release checklist](docs/release-readiness.md) for operational prerequisites.

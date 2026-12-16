@@ -1,13 +1,30 @@
-# Offline release preparation checklist
+# Municipal Accessibility Toolkit release readiness
 
-Scope: private evaluation of the generalized offline application. Public release,
-licensing and live municipal operation require separate decisions.
+The product owner confirmed the right to distribute the curated software,
+documentation and historical aggregate results. The offline distribution and
+any future live municipal operation have separate requirements.
 
-## Original Phase 4 offline verification
+## Completed publication decisions and repository preparation
 
-This record describes the private engineering baseline. The original crawler
-and repository history are excluded from the curated distribution. See the
-[compatibility test rationale](engineering-notes.md) for the test adjustment.
+- [x] Approve the [MIT License](../LICENSE) and Copyright (c) 2026 Robert A. Drabiuk.
+- [x] Approve the Huntington case study, aggregate results and limitations,
+  professional attribution and AI-assisted software engineering disclosure.
+- [x] Establish an independent GitHub history. Exclude the legacy browser
+  crawler, operational inventories, browser data and private recovery materials.
+  Retain the [historical CSV compatibility specification](engineering-notes.md).
+- [x] Configure the description, ten topics, Issues and Discussions.
+- [x] Configure read-only [GitHub Actions verification](../.github/workflows/offline.yml)
+  with pinned actions and no inventory uploads.
+- [x] Verify configuration, all 209 tests and the fictional demo locally on
+  macOS Apple Silicon with Python 3.13.18 and on GitHub-hosted Linux x86-64
+  with Python 3.13.18 and macOS arm64 with Python 3.13.17.
+  See [installation and compatibility](installation.md).
+
+## Engineering verification record
+
+The following checks were performed during the earlier private engineering
+initiative. The curated distribution retains the offline behavior and replaces
+the original source-dependent schema test.
 
 - [x] Reproduce the [installation](installation.md) in a clean extraction with a fresh
   Python 3.13.18 environment without pip or third-party packages.
@@ -21,20 +38,15 @@ and repository history are excluded from the curated distribution. See the
 - [x] Review tracked paths, reachable Git identities, privacy indicators and
   dependency boundaries. This limited review cannot certify absence of secrets.
 
-## Decisions required before public distribution
+## Public launch
 
-- [ ] Determine who owns the historical implementation, new code, documentation
-  and supporting materials. Resolve any employment, municipal or third-party rights.
-- [ ] Confirm permission for attribution, the Huntington case study, aggregate
-  results and historical schema specification. Keep legacy source excluded.
-- [ ] Confirm rights to distribute under the proposed [MIT License](../LICENSE)
-  and approve the copyright notice and any third-party attribution.
-- [ ] Approve a private security reporting channel and any pilot contact process.
-- [ ] Review full publication history, author visibility, old copies and recovery
-  bundles, release contents, security reporting arrangements and repository settings.
-  Keep private artifacts and recovery references out of publication.
-- [ ] Approve the exact release revision, intended audience and visibility.
-  Repeat clean verification against that revision before distribution.
+- [ ] Obtain explicit authorization for the exact public revision and change
+  visibility only for the curated repository.
+- [ ] Enable and independently verify GitHub private vulnerability reporting
+  after public visibility. Update [security guidance](../SECURITY.md).
+- [ ] Check the public README, workflow badge, license, links, anonymous clone,
+  clean installation, tests and fictional demonstration.
+- [ ] Obtain separate approval before tagging or publishing a versioned release.
 
 ## Additional requirements before operational use
 

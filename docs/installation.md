@@ -1,6 +1,6 @@
 # Install and verify the offline checkout
 
-Start with an authorized copy of the repository and a working Python installation
+Start with a checkout of the repository and a working Python installation
 that includes the standard library and `venv`. No package downloads are needed.
 The application runs from the checkout. There is no package installation step.
 
@@ -9,7 +9,15 @@ The application runs from the checkout. There is no package installation step.
 | Environment | Status for the full offline demo |
 | --- | --- |
 | CPython 3.13.18, macOS 27.2.1, Apple Silicon, tested local filesystem | Verified with a fresh virtual environment |
-| Other Python versions, macOS versions or architectures, Linux and other POSIX environments | Unverified. Similar capabilities alone do not establish compatibility. |
+| CPython 3.13.18, GitHub-hosted Linux x86-64 (ubuntu26) | Verified configuration, 209 tests and demo |
+| CPython 3.13.17, GitHub-hosted macOS 26.7.3 arm64 (macos26) | Verified configuration, 209 tests and demo |
+| Other combinations of interpreter, OS, architecture or filesystem | Unverified. Similar capabilities alone do not establish compatibility. |
+
+The [hosted verification run](https://github.com/rdrabiuk/municipal-accessibility-toolkit/actions/runs/49893317585)
+records these specific environments. Runner images and Python patch versions can change.
+
+| Environment | Limitations |
+| --- | --- |
 | Non-POSIX systems, including native Windows Python | Unsupported for checkpoint storage and publication by the current platform checks |
 | Storage missing required filesystem operations | Unsupported for durable publication and resume |
 
@@ -35,7 +43,7 @@ python examples/offline_demo.py
 python -B -m unittest discover -s tests
 ```
 
-Expect Python 3.13.18, a valid configuration for Town of Alder Brook, a verified
+Expect matching Python 3.13 versions, a valid configuration for Town of Alder Brook, a verified
 inventory directory and a final test result of `OK`. No change to `PYTHONPATH`
 is necessary. In a later shell, repeat only the activation line before running
 commands. Close the shell to leave the environment.

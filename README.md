@@ -1,6 +1,8 @@
 # Municipal Accessibility Toolkit
 
-Python toolkit for municipal document discovery, inventory management and digital accessibility remediation planning, intended for open-source distribution.
+[![Offline verification](https://github.com/rdrabiuk/municipal-accessibility-toolkit/actions/workflows/offline.yml/badge.svg?branch=main)](https://github.com/rdrabiuk/municipal-accessibility-toolkit/actions/workflows/offline.yml)
+
+Open-source Python software for municipal document inventory and digital accessibility remediation planning.
 
 When a town replaces a form, **which pages still point to the old copy?**
 A file count cannot answer that question. The Municipal Accessibility Toolkit
@@ -8,14 +10,12 @@ connects each potential document to the pages and link text that lead to it.
 Municipal staff can use that information to plan document reviews, investigate
 broken links and coordinate updates across departments.
 
-Robert A. Drabiuk leads this independent civic technology initiative. Its goal
-is to make practical document inventory tools freely available to municipalities
-of all sizes, developers, nonprofits and commercial organizations.
+Robert A. Drabiuk leads this independent civic technology initiative.
+The [MIT License](LICENSE) allows municipalities, developers, nonprofits and
+commercial organizations to use, adapt and share the toolkit.
 
-> **Private publication candidate.** The proposed [MIT License](LICENSE) is
-> pending final ownership and distribution-rights confirmation. This independent
-> project is not official municipal software. No municipal or organizational
-> endorsement is claimed.
+> This project is independent of municipal government. It is not official
+> municipal software. No municipal or organizational endorsement is claimed.
 
 ## Current project status
 
@@ -24,7 +24,9 @@ websites. Live crawling is disabled and no live operational use is authorized.
 The toolkit does not inspect file contents, assess accessibility or determine
 legal compliance.
 
-- **209 automated tests passed** on the [verified environment](docs/installation.md).
+- **209 automated tests passed** on [three verified environments](docs/installation.md#compatibility).
+  Local macOS on Apple Silicon and GitHub-hosted Linux x86-64 ran Python
+  3.13.18. GitHub-hosted macOS arm64 ran Python 3.13.17.
 - **No third-party Python runtime dependencies.** The offline application and
   demo use the standard library.
 - **Configuration-driven discovery.** JSON settings define which hosts, routes
@@ -40,8 +42,8 @@ legal compliance.
 
 ## Quick start
 
-Use a fresh checkout on the [verified environment](docs/installation.md).
-From the repository root in a POSIX shell with Python 3.13.18 available, run
+Use a fresh checkout on a [verified environment](docs/installation.md).
+From the repository root in a POSIX shell with Python 3.13 available, run
 the following commands. Skip environment creation if already set up.
 
 ```sh
@@ -143,7 +145,7 @@ Tests cover fictional municipalities, malformed inputs, accounting, golden
 CSV bytes, interrupted work, concurrent writers and repeated demo runs.
 See [contributing](CONTRIBUTING.md) and [security boundaries](SECURITY.md).
 
-## Product leadership and AI-assisted engineering
+## Product leadership and AI-assisted software engineering
 
 **Robert A. Drabiuk** defined the municipal business problem, set requirements
 and acceptance criteria, and approved architectural decisions. He directed
@@ -170,7 +172,7 @@ Running the toolkit requires no AI model, inference service or API key.
 
 ### Engineering records
 
-This candidate is a curated distribution of an earlier private engineering
+This toolkit is a curated distribution of an earlier private engineering
 initiative. It includes the generalized software, fictional examples, tests
 and design records. The legacy browser crawler, raw operational evidence and
 original Git history are excluded. Commit references in the engineering notes
@@ -198,13 +200,13 @@ examples. Do not send live targets, credentials or municipal records.
 Interest in a pilot creates no partnership or authorization. A pilot would
 require separate approval, an agreed scope and operational safeguards.
 
-## Limitations and release decisions
+## Operational limitations
 
 Queue exhaustion cannot establish municipal coverage. Full checkpoint writes
 grow expensive with larger runs. Live navigation, spreadsheet-safe delivery
 and downstream compatibility verification remain outstanding. See the
-[release checklist](docs/release-readiness.md) for required safeguards and
-ownership decisions.
+[release checklist](docs/release-readiness.md) for the safeguards required
+before operational use.
 
 ## About
 
@@ -212,8 +214,6 @@ Robert A. Drabiuk — enterprise product leadership, applied AI, technology stra
 
 GitHub: [rdrabiuk](https://github.com/rdrabiuk)
 
-## Proposed license
+## License
 
-The intended distribution license is [MIT](LICENSE), including for commercial
-use. Proposed notice: Copyright (c) 2026 Robert A. Drabiuk. This candidate
-remains private pending rights review and explicit publication approval.
+[MIT License](LICENSE) · Copyright (c) 2026 Robert A. Drabiuk
