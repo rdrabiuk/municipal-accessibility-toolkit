@@ -59,15 +59,28 @@ configuration. The separate [demo](docs/offline-demo.md) runs the application.
 
 ## Reading the demo results
 
-The demo processes two fictional HTML responses, saves and restores progress,
-then verifies a new inventory under `output/demo-<UUID>/`. Each run keeps its
-files in a separate directory.
+The fictional Town of Alder Brook demo saves and restores progress, then
+verifies a fresh inventory under `output/demo-<UUID>/`. Here are the results
+from one run.
 
-**Three links lead to two document candidates.** The home page and boards page
-both link to the same budget. Its simulated HTTP 200 status and PDF media type
-confirm a PDF response. The minutes link ends in `.pdf` but returns HTTP 404,
-so it remains unresolved. Open `links.csv` to see both places a staff member
-would check when replacing the budget.
+| Inventory measure | Count |
+| --- | ---: |
+| HTML pages processed | 2 |
+| Unique document candidates | 2 |
+| Confirmed PDF responses | 1 |
+| Unresolved candidates | 1 |
+| Document-source relationships | 3 |
+
+| Page | Label | Path | HTTP |
+| --- | --- | --- | --- |
+| Home | Budget | `/media/7` | 200 PDF |
+| Boards | Town budget | `/media/7` | 200 PDF |
+| Boards | Minutes | `/minutes.pdf` | 404 |
+
+Home and Boards use different labels for the same budget. Keeping both links
+helps content owners coordinate a replacement and check both pages afterward.
+The meeting minutes remain unresolved despite the `.pdf` extension. Confirmation
+uses HTTP status and media type only.
 
 | Question | File to inspect |
 | --- | --- |
@@ -124,14 +137,25 @@ This observation cannot establish precision or recall.
 
 ## How it works
 
-1. [Configuration](docs/configuration.md) defines allowed hosts, starting
-   URLs, discovery rules, exclusions, budgets and the output directory.
-2. [Offline discovery](municipal_crawler.py) processes supplied responses,
-   preserving requested URLs and resolving links against effective destinations.
-3. [Checkpoint recovery](docs/checkpoints.md) restores validated work,
-   source relationships and cumulative budgets for an explicit execution.
-4. [Inventory publication](docs/inventory-output.md) writes a fresh set of
-   files and verifies the snapshot before consumers use its bytes.
+```mermaid
+flowchart TD
+    A["JSON<br/>configuration"] --> C["Validate URLs and<br/>discover documents"]
+    B["Supplied offline<br/>responses"] --> C
+    C --> D["Record documents<br/>and source links"]
+    D --> E["Save checkpoint"]
+    E -. "Validate and resume" .-> C
+    E -->|Completed run| F["Generate deterministic reports"]
+    F --> G["Publish and verify inventory"]
+    G --> H["pages.csv · documents.csv<br/>links.csv · provenance.csv<br/>summary.txt · manifest.json"]
+```
+
+[Configuration](docs/configuration.md) sets scope and limits.
+[Offline discovery](municipal_crawler.py) resolves links against effective
+URLs and records which pages link to each document. The demo saves the
+initial queue and each completed page. [Recovery](docs/checkpoints.md)
+validates saved work and restores pending pages, relationships and remaining
+budgets. Only a completed run proceeds to [publication](docs/inventory-output.md),
+which verifies the reports against the expected snapshot.
 
 ## Automated verification
 

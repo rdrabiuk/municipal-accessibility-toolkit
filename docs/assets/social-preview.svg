@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Municipal Accessibility Toolkit</title>
+  <desc id="desc">Two source pages link to a shared document. Open-source civic technology by Robert A. Drabiuk.</desc>
+  <rect width="1280" height="640" fill="#081d32"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <path d="M88 113h54" stroke="#53ddc8" stroke-width="6"/>
+    <text x="162" y="122" font-size="29" font-weight="500" fill="#70e5d1">Open-source civic technology</text>
+    <text x="82" y="247" fill="#f5faff" font-weight="700" font-size="90" letter-spacing="-3">Municipal<tspan x="82" dy="99">Accessibility Toolkit</tspan></text>
+    <text x="88" y="426" font-size="34" fill="#d5e7f3">Document discovery · Inventory · Accessibility planning</text>
+    <path d="M88 487H1192" stroke="#32536a" stroke-width="2"/>
+    <text x="88" y="555" font-size="32" font-weight="500" fill="#fff">Robert A. Drabiuk</text>
+  </g>
+  <!-- Two source pages converge on one document. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <g stroke="#43bcae">
+      <path d="M999 157h12q23 0 23 23v103q0 23-23 23h-12m35-74h54"/>
+      <circle cx="1034" cy="232" r="8" fill="#63e4cc"/>
+    </g>
+    <g stroke="#93b8cd">
+      <rect x="920" y="124" width="79" height="66" rx="9"/>
+      <path d="M920 144h79m-61 21h31"/>
+      <rect x="920" y="273" width="79" height="66" rx="9"/>
+      <path d="M920 293h79m-61 21h31"/>
+    </g>
+    <g stroke="#63e4cc">
+      <path d="M1088 167h67l35 35v95h-102z" fill="#0d3948"/>
+      <path d="M1155 167v35h35m-78 24h54m-54 20h54m-54 20h30"/>
+    </g>
+  </g>
+</svg>
