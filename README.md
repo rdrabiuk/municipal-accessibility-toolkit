@@ -71,16 +71,17 @@ from one run.
 | Unresolved candidates | 1 |
 | Document-source relationships | 3 |
 
-| Page | Label | Path | HTTP |
-| --- | --- | --- | --- |
-| Home | Budget | `/media/7` | 200 PDF |
-| Boards | Town budget | `/media/7` | 200 PDF |
-| Boards | Minutes | `/minutes.pdf` | 404 |
+| Page | Label | Target path |
+| --- | --- | --- |
+| Home | Budget | `/media/7` |
+| Boards | Town budget | `/media/7` |
+| Boards | Minutes | `/minutes.pdf` |
 
 Home and Boards use different labels for the same budget. Keeping both links
 helps content owners coordinate a replacement and check both pages afterward.
-The meeting minutes remain unresolved despite the `.pdf` extension. Confirmation
-uses HTTP status and media type only.
+The budget returned HTTP 200 with a PDF media type. The meeting minutes
+returned HTTP 404 and remain unresolved despite the `.pdf` extension.
+Confirmation uses HTTP status and media type only.
 
 | Question | File to inspect |
 | --- | --- |
